@@ -1,0 +1,409 @@
+/* =========================================
+   1. GLOBAIS E ESTRUTURA BÁSICA
+========================================= */
+body {
+    margin: 0;
+    overflow-x: hidden;
+}
+
+header {
+    border: solid white;
+    text-align: center;
+    margin: 0 auto;
+}
+
+#sim {
+    height: 900px;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+    font-size: 2vh;
+    font-weight: bold;
+}
+
+a:hover {
+    color: crimson;
+    text-decoration-line: underline;
+}
+
+svg {
+    align-items: center;
+    width: 3%;
+    color: white;
+    position: relative;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    fill: white;
+}
+
+/* =========================================
+   2. NAVEGAÇÃO
+========================================= */
+nav {
+    text-align: center;
+    margin-top: 5%;
+    text-decoration: none;
+    font-weight: bold;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: black;
+}
+
+nav a {
+    margin-left: 30px;
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    border-left: 2px solid gainsboro;
+    padding-left: 30px;
+}
+
+nav a:first-child {
+    border-left: none;
+}
+
+.selecionado {
+    color: crimson;
+    text-decoration-line: underline;
+}
+
+/* =========================================
+   3. IMAGENS E ITENS DA GALERIA
+========================================= */
+.imagem-yummy {
+    cursor: pointer;
+    margin-top: 2%;
+}
+
+.imagem-lado {
+    height: 311px;
+}
+
+.imagem-salmao {
+    position: absolute;
+    height: 745px;
+    left: 50%;
+    transform: translateX(-50%);
+    margin-top: 2%;
+    transition: transform 0.3s ease;
+}
+
+.imagem-salmao:hover {
+    filter: brightness(50%);
+}
+
+.pancake {
+    position: relative;
+    margin-left: 5%;
+    margin-top: 2%;
+    transition: transform 0.3s ease;
+}
+
+.pancake:hover {
+    filter: brightness(50%);
+}
+
+.lasanha {
+    position: relative;
+    margin-left: 5%;
+    margin-top: 2%;
+    transition: transform 0.3s ease;
+}
+
+.lasanha:hover {
+    filter: brightness(50%);
+}
+
+.bife {
+    position: relative;
+    margin-left: 75%;
+    top: -73vh;
+    transition: transform 0.3s ease;
+}
+
+.bife:hover {
+    filter: brightness(50%);
+}
+
+.bolo {
+    position: relative;
+    margin-left: 75%;
+    top: -69vh;
+    transition: transform 0.3s ease;
+}
+
+.bolo:hover {
+    filter: brightness(50%);
+}
+
+/* =========================================
+   4. SOBREPOSIÇÕES E COMPONENTES VISUAIS
+========================================= */
+.img-sopa-vermelho {
+    width: fit-content;
+}
+
+.quadrado-vermelho {
+    background-color: rgba(250, 0, 0, 0.7);
+    opacity: 0;
+    width: 754px;
+    height: 514px;
+    position: absolute;
+    transition: 0.3s;
+}
+
+.quadrado-vermelho:hover {
+    opacity: 1;
+}
+
+/* =========================================
+   5. SEÇÕES ESPECÍFICAS (IDs #te)
+========================================= */
+#te {
+    position: relative;
+    width: 100%;
+    height: 200px;
+}
+
+#te2 {
+    position: relative;
+    top: 10%;
+    left: 0%;
+    width: 30%;
+    background-color: #dc004d;
+    padding: 14px;
+    text-align: right;
+    color: beige;
+    font-family: 'Segoe UI', Tahoma, Verdana, sans-serif;
+    font-weight: bold;
+    font-size: 3vh;
+}
+
+#te2-5 {
+    position: relative;
+    bottom: 40px;
+    left: 80%;
+    width: 4%;
+    background-color: #dc004d;
+    padding: 3px;
+    text-align: center;
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Verdana, sans-serif;
+    font-weight: bold;
+    font-size: 4vh;
+}
+
+#te3 {
+    position: relative;
+    top: 12.5vh;
+    left: 10%;
+}
+
+#img2 {
+    position: relative;
+    bottom: 280%;
+    left: 55%;
+}
+
+#img2 img {
+    height: 160px;
+    width: 230px;
+}
+
+#te6 {
+    position: relative;
+    bottom: 280%;
+    left: 55%;
+    margin-top: -4%;
+}
+
+#te6 img {
+    height: 160px;
+    width: 230px;
+}
+
+#te7 {
+    position: relative;
+    bottom: 280%;
+    left: 55%;
+    margin-top: -4%;
+}
+
+#te7 img {
+    height: 160px;
+    width: 230px;
+}
+
+#te8 {
+    position: relative;
+    bottom: 280%;
+    left: 55%;
+    margin-top: -4%;
+}
+
+#te8 img {
+    height: 160px;
+    width: 230px;
+}
+
+/* =========================================
+   6. LEGENDAS E TEXTOS EXTRAS
+========================================= */
+#legenda-salmao {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    top: 965px;
+    padding: 10px;
+    border: 2px solid white;
+    background-color: white;
+    text-align: center;
+    font-size: 30px;
+    width: 30%;
+}
+
+#b1 {
+    position: relative;
+    top: 80%;
+    left: 10%;
+    width: 8%;
+    background-color: #dc004d;
+    padding: 10px;
+    text-align: center;
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Verdana, sans-serif;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+#t1 {
+    position: relative;
+    top: 100%;
+    font-size: 20px;
+    left: 10%;
+}
+
+#l1 {
+    position: relative;
+    top: 110%;
+    font-size: 16px;
+    left: 10%;
+    max-width: 780px;
+    font-family: "PT Sans", sans-serif;
+}
+
+#b2 {
+    position: relative;
+    top: -362%;
+    left: 69%;
+    width: 8%;
+    background-color: #dc004d;
+    padding: 10px;
+    text-align: center;
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Verdana, sans-serif;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+#t2 {
+    position: relative;
+    top: -362%;
+    left: 69%;
+    font-size: 20px;
+    max-width: 20%;
+}
+
+#l2 {
+    position: relative;
+    font-size: 16px;
+    top: -362%;
+    left: 69%;
+    max-width: 780px;
+    font-family: "PT Sans", sans-serif;
+    max-width: 20%;
+}
+
+#b3 {
+    position: relative;
+    top: -362%;
+    left: 69%;
+    width: 8%;
+    background-color: #dc004d;
+    padding: 10px;
+    text-align: center;
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Verdana, sans-serif;
+    font-weight: bold;
+    font-size: 14px;
+    max-width: 20%;
+}
+
+#t3 {
+    position: relative;
+    top: -362%;
+    font-size: 20px;
+    left: 69%;
+    max-width: 20%;
+}
+
+#l3 {
+    position: relative;
+    top: -362%;
+    font-size: 16px;
+    left: 69%;
+    font-family: "PT Sans", sans-serif;
+    max-width: 20%;
+}
+
+#b4 {
+    position: relative;
+    top: -362%;
+    left: 69%;
+    width: 8%;
+    background-color: #dc004d;
+    padding: 10px;
+    text-align: center;
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Verdana, sans-serif;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+#t4 {
+    position: relative;
+    top: -362%;
+    font-size: 16px;
+    left: 69%;
+    max-width: 20%;
+    font-family: "PT Sans", sans-serif;
+}
+
+#l4 {
+    position: relative;
+    top: -362%;
+    font-size: 16px;
+    left: 69%;
+    max-width: 20%;
+    font-family: "PT Sans", sans-serif;
+}
+
+#t5 {
+    position: relative;
+    top: -362%;
+    font-size: 16px;
+    left: 69%;
+    max-width: 20%;
+    font-family: "PT Sans", sans-serif;
+}
+
+#l5 {
+    position: relative;
+    top: -362%;
+    font-size: 16px;
+    left: 69%;
+    max-width: 20%;
+    font-family: "PT Sans", sans-serif;
+}
